@@ -2,7 +2,7 @@
 
 # VisCurate: Evaluating Behavioral Equivalence of Visual Skills
 
-[**Md Farhan Ishraq**](https://farhanishraq17.github.io/)<sup>1</sup> · [**Md Farhan Ishmam**](https://farhanishmam.github.io/)<sup>2</sup> · [**Reaz Hassan Joarder**](https://cse.iutoic-dhaka.edu/profile/reaz-hassan)<sup>1</sup> · [**Md Hasanul Kabir**](https://cse.iutoic-dhaka.edu/profile/hasanul/education)<sup>1</sup>
+[**Md Farhan Ishraq**](https://farhanishraq17.github.io/)<sup>1</sup> · [**Md Farhan Ishmam**](https://farhanishmam.github.io/)<sup>1,2</sup> · [**Reaz Hassan Joarder**](https://cse.iutoic-dhaka.edu/profile/reaz-hassan)<sup>1</sup> · [**Md Hasanul Kabir**](https://cse.iutoic-dhaka.edu/profile/hasanul/education)<sup>1</sup>
 
 <sup>1</sup>Islamic University of Technology &nbsp;&nbsp; <sup>2</sup>University of Utah
 
