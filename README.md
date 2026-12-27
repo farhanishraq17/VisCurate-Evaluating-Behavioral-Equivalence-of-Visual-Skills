@@ -12,6 +12,7 @@
 [![arXiv: 2610.30405](https://img.shields.io/badge/arXiv-2610.30405-b31b1b?logo=arxiv&logoColor=b31b1b&labelColor=f5f5f5)](https://arxiv.org/abs/2610.30405)
 [![GitHub: farhanishraq17/VisCurate-Evaluating-Behavioral-Equivalence-of-Visual-Skills](https://img.shields.io/badge/GitHub-farhanishraq17%2FVisCurate--Evaluating--Behavioral--Equivalence--of--Visual--Skills-0077b5?logo=github&logoColor=white&labelColor=000000)](https://github.com/farhanishraq17/VisCurate-Evaluating-Behavioral-Equivalence-of-Visual-Skills)
 <br>
+[![Poster: PDF](https://img.shields.io/badge/Poster-PDF-3b6e64?labelColor=555555)](docs/VisCurate-Poster.pdf)
 [![Citation: BibTeX](https://img.shields.io/badge/Citation-BibTeX-f2b90f?logo=googlescholar&logoColor=white&labelColor=555555)](#citation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-7a0a7f?labelColor=555555)](#license)
 
@@ -68,6 +69,7 @@ should be curated by behavior, not by description.
 - [Benchmark](#benchmark)
 - [Results](#results)
 - [Limitations](#limitations)
+- [Poster](#poster)
 - [Getting Started](#getting-started)
 - [Repository Structure](#repository-structure)
 - [Citation](#citation)
@@ -457,6 +459,14 @@ far from solving the task.
 
 ---
 
+## Poster
+
+<p align="center">
+  <a href="docs/VisCurate-Poster.pdf"><img src="docs/figures/poster.png" width="100%" alt="VisCurate conference poster: motivation, verification method, verifier results, skill repair benchmark, model comparison, and repair F1 by defect rate."></a>
+</p>
+
+---
+
 ## Getting Started
 
 ### Installation
@@ -545,7 +555,7 @@ VisCurate-Evaluating-Behavioral-Equivalence-of-Visual-Skills/
 │   └── cluster/         vLLM serving, benchmark and curation-sweep drivers
 ├── configs/             YAML configuration (probes, thresholds, ground truth, corruption grid)
 ├── data/                committed probe-battery manifest and COCO metadata
-├── docs/                results report and figures
+├── docs/                results report, figures and poster
 ├── tests/               determinism, contract and gating tests
 ├── pyproject.toml
 └── requirements.txt
